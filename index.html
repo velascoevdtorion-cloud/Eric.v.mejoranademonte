@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mejorana del monte · Ficha botánica de Santiago Yeche</title>
+<meta name="description" content="Ficha botánica interactiva de la mejorana del monte (Lamiaceae): especies, fotos, usos y claves de identificación. Santiago Yeche, Jocotitlán, Estado de México.">
+<style>
+:root{
+  --bg:#f6f5ef; --card:#fff; --ink:#26302a; --muted:#5b655e; --line:#dbe2dc;
+  --sage:#2d4739; --sage2:#4a6b58; --sage-soft:#e6ede8; --clay:#9c6644; --clay-soft:#f5ebe4;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#141a16; --card:#1c241f; --ink:#e8eee9; --muted:#a3afa6; --line:#2e3a32;
+        --sage:#0f1b14; --sage2:#3d5c4a; --sage-soft:#243229; --clay:#d9a27c; --clay-soft:#2c2620;}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;line-height:1.2}
+a{color:var(--sage2)}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+nav{position:sticky;top:0;z-index:20;background:var(--sage);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+nav .in{max-width:1100px;margin:0 auto;padding:.7rem 5%;display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap}
+nav strong{font-family:Georgia,serif;margin-right:auto}
+nav a{color:#e6ede8;text-decoration:none;font-size:.92rem}
+nav a:hover{text-decoration:underline}
+
+.hero{background:linear-gradient(135deg,var(--sage),var(--sage2));color:#fff;padding:3.5rem 5%}
+.hero .in{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:.6rem}
+.hero .sci{font-style:italic;color:#d6e4db;margin-bottom:1rem}
+.hero p{max-width:560px;color:#f0f5f2}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;border:3px solid rgba(255,255,255,.25);background:#33523f}
+.credit{font-size:.75rem;color:#d6e4db;margin-top:.4rem}
+
+main{max-width:1100px;margin:0 auto;padding:2.5rem 5%}
+section{margin-bottom:3.5rem}
+h2{color:var(--sage2);font-size:1.8rem;padding-bottom:.4rem;border-bottom:2px solid var(--sage-soft);margin-bottom:.5rem}
+@media (prefers-color-scheme:dark){h2{color:#9fc3ae}}
+.sub{color:var(--muted);margin-bottom:1.4rem}
+
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.tab,.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:.5rem .9rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.92rem}
+.tab[aria-selected="true"],.chip[aria-pressed="true"]{background:var(--sage2);color:#fff;border-color:var(--sage2)}
+.panel{display:grid;grid-template-columns:.9fr 1.1fr;gap:1.5rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.3rem}
+.panel img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:var(--sage-soft)}
+.panel h3{font-size:1.4rem;margin-bottom:.2rem}
+.panel .region{display:inline-block;background:var(--sage-soft);padding:.15rem .6rem;border-radius:4px;font-size:.8rem;margin-bottom:.7rem}
+.panel dl{margin-top:.8rem;display:grid;grid-template-columns:auto 1fr;gap:.3rem .9rem;font-size:.93rem}
+.panel dt{font-weight:600;color:var(--muted)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1.2rem}
+.card h3{font-size:1.05rem;color:var(--sage2);margin-bottom:.4rem}
+.card p{font-size:.94rem}
+.card.hide{display:none}
+.card .tagrow{margin-top:.6rem;font-size:.78rem;color:var(--clay)}
+
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1.1rem;margin-bottom:.7rem}
+summary{cursor:pointer;font-weight:600;color:var(--sage2)}
+details p{margin-top:.5rem;font-size:.94rem}
+
+.toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.8rem}
+.toc a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;text-decoration:none;color:var(--ink);transition:border-color .2s}
+.toc a:hover{border-color:var(--sage2)}
+.toc strong{display:block;color:var(--sage2);font-family:Georgia,serif}
+.toc span{font-size:.85rem;color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.yes,.no{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.2rem 1.3rem}
+.yes{border-top:4px solid var(--sage2)}.no{border-top:4px solid var(--clay)}
+.yes h3{color:var(--sage2)}.no h3{color:var(--clay)}
+.yes ul,.no ul{margin:.6rem 0 0 1.1rem}
+.yes li,.no li{margin-bottom:.45rem;font-size:.94rem}
+.qbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.3rem;min-height:120px}
+.qbox h3{color:var(--sage2);margin-bottom:.4rem}
+.qbox ul{margin:.4rem 0 .6rem 1.1rem;font-size:.94rem}
+.qbox a{font-size:.9rem}
+.calwrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem}
+.cal{min-width:680px;display:grid;grid-template-columns:130px repeat(12,1fr);gap:4px;align-items:center}
+.cal .lab{font-size:.85rem;font-weight:600}
+.cal .mh{border:0;background:var(--sage-soft);color:var(--ink);border-radius:6px;padding:.4rem 0;font:inherit;font-size:.8rem;cursor:pointer}
+.cal .mh[aria-pressed="true"]{background:var(--sage2);color:#fff}
+.cal .c{height:26px;border-radius:5px;background:var(--bg);border:1px solid var(--line)}
+.cal .c.on{border-color:transparent}
+.cal .c.sow.on{background:#7fa98f}.cal .c.flo.on{background:#d8a7c3}.cal .c.har.on{background:#c9b458}.cal .c.pru.on{background:#a98c6c}.cal .c.fro.on{background:#8eb4d4}
+.cal .c.sel{outline:2px solid var(--clay);outline-offset:1px}
+.calbox{margin-top:1rem}
+.legend{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.82rem;color:var(--muted);margin-top:.8rem}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:.35rem;vertical-align:-1px}
+.layout{max-width:1300px;margin:0 auto;padding:0 4%;display:grid;grid-template-columns:230px minmax(0,1fr);gap:1.5rem}
+.layout main{max-width:none;margin:0;padding:2.5rem 0}
+.side{position:sticky;top:3.6rem;align-self:start;max-height:calc(100vh - 4.6rem);overflow-y:auto;padding:2.5rem 0 1rem}
+.side h2{border:0;font-size:1.05rem;margin:0 0 .6rem;padding:0}
+.side #toc{display:block}
+.side a{display:block;padding:.55rem .8rem;border-left:3px solid var(--line);text-decoration:none;color:var(--ink);font-size:.93rem;transition:background .2s}
+.side a:hover{background:var(--sage-soft)}
+.side a.act{border-left-color:var(--sage2);background:var(--sage-soft);color:var(--sage2);font-weight:600}
+@media (prefers-color-scheme:dark){.side a.act{color:#9fc3ae}}
+@media (max-width:900px){
+  html{scroll-padding-top:110px}
+  .layout{display:block;padding:0 5%}
+  .layout main{padding:1.5rem 0}
+  .side{top:3rem;z-index:15;background:var(--bg);display:flex;overflow-x:auto;max-height:none;padding:.4rem 0;margin:0 -5%;padding-inline:5%;border-bottom:1px solid var(--line)}
+  .side h2{display:none}
+  .side #toc{display:flex;gap:.3rem}
+  .side a{white-space:nowrap;border-left:0;border-bottom:3px solid transparent;padding:.5rem .7rem}
+  .side a.act{border-bottom-color:var(--sage2)}
+}
+.alert{background:var(--clay-soft);border-left:4px solid var(--clay);padding:1rem 1.2rem;border-radius:6px;font-size:.93rem}
+footer{background:var(--sage);color:#d6e4db;text-align:center;padding:2rem 5%;font-size:.88rem}
+footer a{color:#fff}
+@media (max-width:760px){.hero .in,.panel{grid-template-columns:1fr}nav .links{display:none}}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-top:1.2rem}
+.photos figure{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.photos img{display:block;width:100%;height:auto}
+.photos figcaption{padding:.6rem .8rem;font-size:.88rem}
+nav{position:static}
+html{scroll-padding-top:20px}
+.side{top:1rem;max-height:calc(100vh - 2rem)}
+@media (max-width:900px){html{scroll-padding-top:70px}.side{top:0;max-height:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="in">
+  <strong>Herbario digital · Santiago Yeche</strong>
+</div></nav>
+
+<header class="hero"><div class="in">
+  <div>
+    <h1>Mejorana del monte</h1>
+    <p class="sci">Origanum vulgare · Poliomintha longiflora · Thymus mastichina</p>
+    <p>Hierba aromática silvestre de la familia Lamiaceae, con aceites ricos en timol y carvacrol. Esta ficha reúne las especies que reciben este nombre, fotos reales y una guía para reconocerla en campo, en Santiago Yeche, Jocotitlán, Estado de México.</p>
+  </div>
+  <figure>
+    <img data-src="https://commons.wikimedia.org/wiki/Special:FilePath/Origanum_vulgare_-_harilik_pune.jpg?width=700" alt="Inflorescencia de orégano silvestre (Origanum vulgare) con flores rosadas">
+    <figcaption class="credit">Foto: Iifar, Wikimedia Commons, CC BY-SA 3.0</figcaption>
+  </figure>
+</div></header>
+
+<div class="layout">
+<aside class="side" aria-label="Índice">
+  <h2>Índice</h2>
+  <div id="toc">
+    <a href="#especies">Especies</a>
+    <a href="#morfologia">Cómo reconocerla</a>
+    <a href="#usos">Usos tradicionales</a>
+    <a href="#calendario">Calendario</a>
+    <a href="#recomendaciones">Úsala con buen juicio</a>
+    <a href="#cuidados">Cuidados y precauciones</a>
+  </div>
+</aside>
+<main>
+
+<section id="especies">
+  <h2>Una planta, varios nombres</h2>
+  <p class="sub">“Mejorana del monte” cambia de especie según la región. Elige una para ver sus rasgos.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+</section>
+
+<section id="morfologia">
+  <h2>Cómo reconocerla</h2>
+  <p class="sub">Abre cada rasgo para leer el detalle.</p>
+  <details open><summary>Porte y tallos</summary><p>Subarbusto o hierba perenne de 30 a 80 cm. Tallos erectos, de sección cuadrada y a menudo con pelillos finos; algo leñosos en la base.</p></details>
+  <details><summary>Hojas</summary><p>Pequeñas (1 a 3 cm), opuestas, ovaladas o lanceoladas, verde grisáceo. Al trasluz se ven puntos glandulares con aceite esencial; al frotarlas sueltan un aroma intenso.</p></details>
+  <details><summary>Flores</summary><p>Agrupadas en espigas o cabezuelas terminales. El color va del blanco rosado al malva o púrpura pálido. Son muy visitadas por abejas.</p></details>
+  <details><summary>Hábitat</summary><p>Laderas soleadas, bordes de camino, claros de bosque y matorrales con suelo bien drenado, en un rango amplio de altitud.</p></details>
+</section>
+
+<section id="usos">
+  <h2>Usos tradicionales</h2>
+  <p class="sub">Elige una categoría para ver sus usos.</p>
+  <div class="tabs" id="chips">
+    <button class="chip" data-f="cocina" aria-pressed="true">Cocina</button>
+    <button class="chip" data-f="tradicional" aria-pressed="false">Herbolaria</button>
+    <button class="chip" data-f="ecologia" aria-pressed="false">Ecología</button>
+  </div>
+  <div class="grid" id="usos-grid">
+    <div class="card" data-c="cocina"><h3>Condimento</h3><p>Hojas secas o frescas en guisos, frijoles, carnes, salsas y adobos.</p><div class="tagrow">Cocina</div></div>
+    <div class="card" data-c="tradicional"><h3>Infusión</h3><p>Se prepara en té en la medicina popular para molestias digestivas y de garganta. Es un uso tradicional, no un tratamiento comprobado.</p><div class="tagrow">Herbolaria</div></div>
+    <div class="card" data-c="ecologia"><h3>Planta melífera</h3><p>Sus flores alimentan abejas y otros polinizadores durante la floración.</p><div class="tagrow">Ecología</div></div>
+    <div class="card" data-c="ecologia"><h3>Cobertura de laderas</h3><p>Sus raíces ayudan a sujetar el suelo en terrenos secos y con pendiente.</p><div class="tagrow">Ecología</div></div>
+  </div>
+</section>
+
+<section id="calendario">
+  <h2>Calendario de la planta</h2>
+  <p class="sub">Referencia para clima templado del centro de México. Toca un mes para ver qué hacer; ajústalo según tu parcela y el año.</p>
+  <div class="calwrap"><div class="cal" id="cal"></div></div>
+  <div class="legend"><span><i style="background:#7fa98f"></i>Siembra</span><span><i style="background:#d8a7c3"></i>Floración</span><span><i style="background:#c9b458"></i>Cosecha</span><span><i style="background:#a98c6c"></i>Poda</span><span><i style="background:#8eb4d4"></i>Protección del frío</span></div>
+  <div class="qbox calbox" id="calbox" aria-live="polite"></div>
+</section>
+
+<section id="recomendaciones">
+  <h2>Úsala con buen juicio</h2>
+  <p class="sub">Guía general de uso. Ante cualquier duda de salud, consulta a un profesional.</p>
+  <div class="two">
+    <div class="yes"><h3>Cuándo es recomendable</h3><ul>
+      <li>Como condimento en las cantidades normales de la cocina.</li>
+      <li>En infusión ocasional y suave, en personas adultas sanas.</li>
+      <li>En el huerto o jardín, si quieres atraer abejas y otros polinizadores.</li>
+      <li>En sitios soleados y secos, donde otras plantas sufren.</li>
+      <li>Cuando estás seguro de la especie, comparando tallo cuadrado, hojas opuestas y aroma.</li>
+      <li>Para cosechar: antes de que abra la flor, y cortando solo las puntas.</li>
+    </ul></div>
+    <div class="no"><h3>Cuándo no es recomendable</h3><ul>
+      <li>Embarazo y lactancia, en dosis medicinales o aceite esencial.</li>
+      <li>Alergia a otras lamiáceas (menta, albahaca, salvia, tomillo).</li>
+      <li>Si tomas anticoagulantes o medicamentos para la diabetes, o tienes una cirugía próxima: consulta antes.</li>
+      <li>Aceite esencial sin diluir, sobre la piel o por vía oral.</li>
+      <li>Niños pequeños y bebés, salvo indicación de su médico.</li>
+      <li>Si no puedes confirmar la especie, o la planta creció junto a caminos fumigados o con basura.</li>
+      <li>Arrancarla de raíz en el monte: toma poco y deja que la población se recupere.</li>
+      <li>Sembrarla en suelo encharcado o en sombra densa, donde se pudre o se debilita.</li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="cuidados">
+  <h2>Cuidados y precauciones</h2>
+  <div class="alert">Esta ficha es informativa. No sustituye la opinión de un profesional de la salud. Evita el uso medicinal en el embarazo, y consulta antes de usarla si tomas medicamentos o tienes alergia a otras lamiáceas (menta, albahaca, salvia). Confirma siempre la especie antes de consumirla.</div>
+  <div class="grid" style="margin-top:1.2rem">
+    <div class="card"><h3>Sol</h3><p>Pleno sol, al menos seis horas al día.</p></div>
+    <div class="card"><h3>Suelo</h3><p>Ligero y con buen drenaje. El encharcamiento pudre la raíz.</p></div>
+    <div class="card"><h3>Riego</h3><p>Moderado. Deja secar la superficie entre riegos.</p></div>
+    <div class="card"><h3>Cosecha</h3><p>Corta las puntas antes de que abra la flor; secar a la sombra conserva el aroma.</p></div>
+    <div class="card"><h3>Propagación</h3><p>Se multiplica por semilla, por esquejes de punta y dividiendo la mata. Los esquejes mantienen el aroma de la planta madre.</p></div>
+    <div class="card"><h3>Poda</h3><p>Una poda ligera después de la floración mantiene la mata compacta y evita que se vuelva leñosa y desordenada.</p></div>
+    <div class="card"><h3>Heladas</h3><p>En zonas frías, cubre las plantas jóvenes o ponlas en maceta bajo techo durante las noches más frías.</p></div>
+    <div class="card"><h3>Plagas</h3><p>Es poco atacada por plagas. El exceso de humedad causa más problemas que los insectos: hongos y pudrición de raíz.</p></div>
+  </div>
+</section>
+
+</main>
+</div>
+
+<footer>
+  <p>Ficha botánica · Santiago Yeche, Jocotitlán, Estado de México.</p>
+  <p>Foto principal de <a href="https://commons.wikimedia.org">Wikimedia Commons</a> (Iifar, CC BY-SA 3.0).</p>
+</footer>
+
+<script>
+const IMG_OV = "https://commons.wikimedia.org/wiki/Special:FilePath/Origanum_vulgare_-_harilik_pune.jpg?width=900";
+const SPECIES = [
+  {name:"Poliomintha longiflora", region:"México: sierras y laderas", img:"img/poliomintha-longiflora.jpg",
+   text:"Arbusto leñoso de matorrales, cañadas rocosas y laderas con buen drenaje. Se conoce como orégano mexicano o de monte.",
+   data:{Porte:"Arbusto leñoso",Hojas:"Pequeñas, opuestas",Flor:"Tubular, rosada a lila",Aroma:"Orégano intenso"}},
+  {name:"Origanum vulgare", region:"Eurasia y zonas templadas", img:IMG_OV,
+   text:"Hierba perenne que crece sola en claros de bosque, bordes de camino y laderas soleadas con suelo bien drenado.",
+   data:{Porte:"Hierba perenne",Hojas:"Ovaladas, opuestas",Flor:"Rosa a púrpura, en espiga",Aroma:"Orégano suave"}},
+  {name:"Thymus mastichina", region:"Península Ibérica", img:"img/thymus-mastichina.jpg",
+   text:"Llamada mejorana silvestre o tomillo blanco. Tiene cabezuelas florales blanco cremoso y un aroma alcanforado.",
+   data:{Porte:"Mata pequeña",Hojas:"Estrechas, grisáceas",Flor:"Cabezuelas blancas",Aroma:"Alcanforado"}}
+];
+
+/* Imagen de respaldo si la foto no carga */
+function fallback(img){
+  const svg = encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="#e6ede8"/><path d="M100 180V70M100 140c-25-10-38-25-44-45M100 120c25-10 38-25 44-45" stroke="#4a6b58" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="100" cy="60" r="12" fill="#d8a7c3"/><circle cx="56" cy="92" r="9" fill="#d8a7c3"/><circle cx="144" cy="72" r="9" fill="#d8a7c3"/></svg>');
+  img.onerror = null; img.src = "data:image/svg+xml," + svg;
+}
+function setImg(img, src){ img.onerror = () => fallback(img); img.src = src; }
+
+/* Hero */
+document.querySelectorAll("img[data-src]").forEach(i => setImg(i, i.dataset.src));
+
+/* Pestañas de especies */
+const tabs = document.getElementById("tabs"), panel = document.getElementById("panel");
+function showSpecies(i){
+  const s = SPECIES[i];
+  [...tabs.children].forEach((b,k) => b.setAttribute("aria-selected", k===i));
+  panel.innerHTML = `<img alt="Foto de ${s.name}"><div><h3><em>${s.name}</em></h3><span class="region">${s.region}</span><p>${s.text}</p><dl>${Object.entries(s.data).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl></div>`;
+  setImg(panel.querySelector("img"), s.img);
+}
+SPECIES.forEach((s,i) => {
+  const b = document.createElement("button");
+  b.className = "tab"; b.role = "tab"; b.textContent = s.name;
+  b.onclick = () => showSpecies(i); tabs.appendChild(b);
+});
+showSpecies(1);
+
+/* Filtro de usos */
+document.querySelectorAll("#chips .chip").forEach(c => c.onclick = () => {
+  document.querySelectorAll("#chips .chip").forEach(x => x.setAttribute("aria-pressed", x === c));
+  document.querySelectorAll("#usos-grid .card").forEach(card =>
+    card.classList.toggle("hide", c.dataset.f !== "todos" && card.dataset.c !== c.dataset.f));
+});
+
+document.querySelector("#chips .chip").click();
+
+/* Calendario */
+const MES = ["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"];
+const MESL = ["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"];
+const ROWS = [
+ {n:"Siembra", c:"sow", m:[2,3,4]},
+ {n:"Floración", c:"flo", m:[5,6,7,8]},
+ {n:"Cosecha", c:"har", m:[4,5,6,7,8]},
+ {n:"Poda", c:"pru", m:[9,10]},
+ {n:"Protección del frío", c:"fro", m:[11,0,1]}
+];
+const TIPS = [
+ "Protege las plantas jóvenes de heladas y evita regar de noche.",
+ "Mantén riego mínimo. Prepara semilleros bajo techo para la siembra.",
+ "Empieza a sembrar o trasplantar cuando pase el riesgo de heladas fuertes.",
+ "Buen mes para sembrar. Riega de forma moderada y mantén la tierra suelta.",
+ "Última ventana de siembra. Empieza a cortar puntas tiernas antes de la flor.",
+ "Llegan las flores. Con las lluvias, cuida que no se encharque la tierra.",
+ "Plena floración. Visitan las abejas; cosecha con moderación.",
+ "Sigue la floración. Buen momento para secar ramitas a la sombra.",
+ "Última cosecha fuerte del año. Deja algo de planta para el invierno.",
+ "Poda ligera después de la flor para mantener la mata compacta.",
+ "Termina la poda. Reduce el riego y prepárate para el frío.",
+ "Cubre o protege las plantas en las noches frías. Casi no necesitan riego."
+];
+const cal = document.getElementById("cal"), cb = document.getElementById("calbox");
+cal.appendChild(Object.assign(document.createElement("span"),{className:"lab"}));
+MES.forEach((m,i) => {
+  const b = document.createElement("button");
+  b.className = "mh"; b.textContent = m; b.dataset.i = i; b.setAttribute("aria-pressed","false");
+  b.onclick = () => showMonth(i); cal.appendChild(b);
+});
+ROWS.forEach(r => {
+  cal.appendChild(Object.assign(document.createElement("span"),{className:"lab",textContent:r.n}));
+  for(let i=0;i<12;i++){
+    const d = document.createElement("div");
+    d.className = "c " + r.c + (r.m.includes(i) ? " on" : ""); d.dataset.i = i;
+    d.title = r.n + " · " + MESL[i]; cal.appendChild(d);
+  }
+});
+function showMonth(i){
+  cal.querySelectorAll(".mh").forEach(b => b.setAttribute("aria-pressed", +b.dataset.i===i));
+  cal.querySelectorAll(".c").forEach(c => c.classList.toggle("sel", +c.dataset.i===i));
+  const act = ROWS.filter(r => r.m.includes(i)).map(r => r.n);
+  cb.innerHTML = `<h3>${MESL[i]}</h3><p><strong>Actividades:</strong> ${act.length ? act.join(", ") : "Mes de descanso"}.</p><p>${TIPS[i]}</p>`;
+}
+showMonth(new Date().getMonth());
+
+/* Índice lateral: resalta el apartado que estás leyendo */
+const links = [...document.querySelectorAll("#toc a")];
+const secs = links.map(a => document.querySelector(a.getAttribute("href")));
+const side = document.querySelector(".side");
+let ticking = false;
+function setActive(){
+  ticking = false;
+  let idx = 0;
+  secs.forEach((el,i) => { if(el && el.getBoundingClientRect().top <= 140) idx = i; });
+  if(window.innerHeight + window.scrollY >= document.body.scrollHeight - 4) idx = secs.length - 1;
+  links.forEach((a,i) => a.classList.toggle("act", i === idx));
+  if(getComputedStyle(side).display === "flex"){
+    const a = links[idx];
+    side.scrollLeft = a.offsetLeft - (side.clientWidth - a.offsetWidth) / 2;
+  }
+}
+window.addEventListener("scroll", () => { if(!ticking){ ticking = true; requestAnimationFrame(setActive); } }, {passive:true});
+window.addEventListener("resize", setActive);
+setActive();
+</script>
+</body>
+</html>
